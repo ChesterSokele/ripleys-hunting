@@ -9,12 +9,14 @@ import { initHeader } from './header.js';
 import { initScope } from './scope.js';
 import { initForm } from './form.js';
 import { initDeferred } from './defer.js';
+import { initAnalytics } from './analytics.js';
 
 initTheme();
 initHeader();
 initScope();
 initForm();
 initDeferred();
+if ('requestIdleCallback' in window) requestIdleCallback(initAnalytics, { timeout: 2500 }); else setTimeout(initAnalytics, 1500);
 
 // Page-specific / heavier modules load on demand so they never block first paint.
 const has = sel => document.querySelector(sel);

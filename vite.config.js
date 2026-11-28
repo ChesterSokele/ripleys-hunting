@@ -6,8 +6,8 @@ import { resolve } from 'node:path';
 const pages = fs.existsSync('data/pages.json') ? JSON.parse(fs.readFileSync('data/pages.json', 'utf8')) : ['index.html'];
 
 export default defineConfig({
-  // './' keeps every URL relative, so the build works at a domain root, in a sub-folder or on any static host.
-  base: './',
+  // Root-absolute URLs: the site is served from the root of its domain (clean URLs such as /species/impala-hunting-south-africa/).
+  base: '/',
   build: {
     target: 'es2020',
     cssMinify: true,

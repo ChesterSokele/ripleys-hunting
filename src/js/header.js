@@ -33,5 +33,5 @@ export function initHeader() {
       else if (!e.shiftKey && document.activeElement === last) { e.preventDefault(); first.focus(); }
     }
   });
-  window.matchMedia('(min-width: 64rem)').addEventListener('change', e => { if (e.matches) setOpen(false); });
+  window.matchMedia('(min-width: 72rem)').addEventListener('change', e => { if (e.matches) setOpen(false); });
 }

@@ -1,0 +1,158 @@
+{
+  "trailingSlash": true,
+  "redirects": [
+    {
+      "source": "/index.html",
+      "destination": "/",
+      "permanent": true
+    },
+    {
+      "source": "/packages.html",
+      "destination": "/south-african-hunting-packages/",
+      "permanent": true
+    },
+    {
+      "source": "/gallery.html",
+      "destination": "/gallery/",
+      "permanent": true
+    },
+    {
+      "source": "/animals/",
+      "destination": "/species/",
+      "permanent": true
+    },
+    {
+      "source": "/animals/blesbuck.html",
+      "destination": "/species/blesbok-hunting-south-africa/",
+      "permanent": true
+    },
+    {
+      "source": "/animals/blue-wildebeest.html",
+      "destination": "/species/blue-wildebeest-hunting-south-africa/",
+      "permanent": true
+    },
+    {
+      "source": "/animals/burchell-zebra.html",
+      "destination": "/species/burchells-zebra-hunting-south-africa/",
+      "permanent": true
+    },
+    {
+      "source": "/animals/buffalo.html",
+      "destination": "/species/cape-buffalo-hunting-south-africa/",
+      "permanent": true
+    },
+    {
+      "source": "/animals/cape-eland.html",
+      "destination": "/species/cape-eland-hunting-south-africa/",
+      "permanent": true
+    },
+    {
+      "source": "/animals/chacma-baboon.html",
+      "destination": "/species/chacma-baboon-hunting-south-africa/",
+      "permanent": true
+    },
+    {
+      "source": "/animals/duiker.html",
+      "destination": "/species/duiker-hunting-south-africa/",
+      "permanent": true
+    },
+    {
+      "source": "/animals/giraffe.html",
+      "destination": "/species/giraffe-hunting-south-africa/",
+      "permanent": true
+    },
+    {
+      "source": "/animals/greater-kudu.html",
+      "destination": "/species/greater-kudu-hunting-south-africa/",
+      "permanent": true
+    },
+    {
+      "source": "/animals/impala.html",
+      "destination": "/species/impala-hunting-south-africa/",
+      "permanent": true
+    },
+    {
+      "source": "/animals/nyala.html",
+      "destination": "/species/nyala-hunting-south-africa/",
+      "permanent": true
+    },
+    {
+      "source": "/animals/oryx.html",
+      "destination": "/species/oryx-gemsbok-hunting-namibia/",
+      "permanent": true
+    },
+    {
+      "source": "/animals/red-hartebeest.html",
+      "destination": "/species/red-hartebeest-hunting-south-africa/",
+      "permanent": true
+    },
+    {
+      "source": "/animals/red-lechwe.html",
+      "destination": "/species/red-lechwe-hunting-south-africa/",
+      "permanent": true
+    },
+    {
+      "source": "/animals/roan.html",
+      "destination": "/species/roan-antelope-hunting-south-africa/",
+      "permanent": true
+    },
+    {
+      "source": "/animals/sable.html",
+      "destination": "/species/sable-antelope-hunting-south-africa/",
+      "permanent": true
+    },
+    {
+      "source": "/animals/springbuck.html",
+      "destination": "/species/springbok-hunting-south-africa/",
+      "permanent": true
+    },
+    {
+      "source": "/animals/steenbok.html",
+      "destination": "/species/steenbok-hunting-south-africa/",
+      "permanent": true
+    },
+    {
+      "source": "/animals/warthog.html",
+      "destination": "/species/warthog-hunting-south-africa/",
+      "permanent": true
+    },
+    {
+      "source": "/animals/waterbuck.html",
+      "destination": "/species/waterbuck-hunting-south-africa/",
+      "permanent": true
+    }
+  ],
+  "headers": [
+    {
+      "source": "/assets/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/media/(.*)",
+      "headers": [
+        {
+          "key": "Cache-Control",
+          "value": "public, max-age=31536000, immutable"
+        }
+      ]
+    },
+    {
+      "source": "/(.*)",
+      "headers": [
+        {
+          "key": "X-Content-Type-Options",
+          "value": "nosniff"
+        },
+        {
+          "key": "Referrer-Policy",
+          "value": "strict-origin-when-cross-origin"
+        }
+      ]
+    }
+  ]
+}

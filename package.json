@@ -10,7 +10,10 @@
     "prebuild": "node scripts/build-pages.mjs",
     "build": "vite build",
     "preview": "vite preview",
-    "hero": "node scripts/make-hero-video.mjs"
+    "hero": "node scripts/make-hero-video.mjs",
+    "predev": "node scripts/build-pages.mjs",
+    "qa": "node scripts/qa-check.mjs",
+    "postbuild": "node scripts/postbuild.mjs"
   },
   "keywords": [],
   "author": "",
