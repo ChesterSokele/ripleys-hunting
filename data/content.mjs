@@ -92,7 +92,7 @@ export const pages = {
         <p>Ripley Safaris is based at Farm a Boekenhoutfontein, on the R565 near Rustenburg in South Africa’s North West province. Every booking is matched with a dedicated professional hunter who guides you through the day — locating game, selecting a trophy animal, and placing a clean, ethical shot.</p>
         <p>The main focus is <a href="/plains-game-hunting-south-africa/">plains game hunting</a>. Guests stay on the reserve in thatch and stone-built lodging, eat in the boma and tour the Paul Kruger Museum on the property. Airport pick-up and drop-off, a well-equipped hunting vehicle, trackers and skinners are included.</p>` },
       { kicker: 'Choose your hunt', h2: 'Packages and <em>custom safaris</em>', html: `
-        <p>Three fixed-price safaris — a 6-day <a href="/south-african-hunting-packages/#beginners-safari">Beginners Safari</a> (US$5,000), an 8-day <a href="/south-african-hunting-packages/#deluxe-safari">Deluxe Safari</a> (US$7,000) and a 10-day <a href="/south-african-hunting-packages/#premium-safari">Premium Safari</a> (US$11,000) — cover the most popular combinations. If you want a particular species mix or length of stay, a custom safari is charged at daily rates. The <a href="/hunting-safari-cost/">cost guide</a> explains what is and is not included.</p>` },
+        <p>Three fixed-price <a href="/south-african-hunting-packages/">South Africa hunting packages</a> — a 6-day <a href="/south-african-hunting-packages/#beginners-safari">Beginners Safari</a> (US$5,000), an 8-day <a href="/south-african-hunting-packages/#deluxe-safari">Deluxe Safari</a> (US$7,000) and a 10-day <a href="/south-african-hunting-packages/#premium-safari">Premium Safari</a> (US$11,000) — cover the most popular combinations. If you want a particular species mix or length of stay, a custom safari is charged at daily rates. The <a href="/hunting-safari-cost/">cost guide</a> explains what is and is not included.</p>` },
       { kicker: 'Species', h2: 'Twenty <em>species</em> to choose from', html: `
         <p>The reserve’s listed species range from impala, blesbok and warthog to greater kudu, nyala and sable, with Cape buffalo available to experienced hunters on request. Each species has its own guide with a difficulty rating, habitat notes and the package that includes it — start at the <a href="/species/">species directory</a>. Availability of individual species and numbers is confirmed when you request a quote.</p>` },
       { kicker: 'Where we are', h2: 'Rustenburg, North West <em>province</em>', html: `
@@ -151,13 +151,22 @@ export const pages = {
 
   packages: {
     path: '/south-african-hunting-packages/', nav: 'Packages',
-    title: 'South African Hunting Packages & Daily Rates | Ripley Safaris',
-    description: 'Fixed-price hunting packages — 6, 8 and 10 day plains game safaris near Rustenburg from US$5,000 — with daily rates, inclusions and exclusions.',
-    kicker: 'Hunting packages', h1: 'South African hunting <em>packages</em>',
-    lede: 'Book to leave your footprint in Africa. Choose a fixed-price package, or ask for a custom itinerary built around the trophies you want most.',
+    title: 'South Africa Hunting Packages from US$5,000 | Ripley Safaris',
+    description: 'South Africa hunting packages from US$5,000: 6, 8 and 10 day plains game safaris near Rustenburg, with lodging, meals, professional hunter and airport transfers.',
+    kicker: 'Hunting packages', h1: 'South Africa hunting <em>packages</em>',
+    lede: 'Fixed-price plains game safaris near Rustenburg: 6 days for US$5,000, 8 days for US$7,000 or 10 days for US$11,000. Custom itineraries are available too.',
     hero: { id: 'image00244', alt: 'Waterbuck bull standing in green grassland', pos: '75% 55%' }, schema: 'CollectionPage',
     // rendered by build-pages.mjs (package cards, rates, inclusions) — extra text below
     faqIds: [1, 5, 14, 17],
+    // Questions shown only on this page, after the shared ones above
+    extraFaqs: [
+      ['Are trophy fees included in the hunting packages?',
+       'The package price covers the animals listed for that package. Other animals are not part of the listed price.',
+       '<p>Ask for a written quote if you want to add a species or change the mix. On custom safaris, trophy fees are quoted separately for each animal, and VAT and the trophy handling fee are extra.</p>'],
+      ['Are flights included in South Africa hunting packages?',
+       'No. Internal and international flights are not included, but airport pick-up and drop-off are.',
+       '<p>Shipping, taxidermy, rifle hire and ammunition are also charged separately. See <a href="/travel-planning/">travel planning</a> before you book flights.</p>'],
+    ],
     cta: { title: 'Ready to book your <em>safari?</em>', text: 'Get in touch and we will help you choose the right package or build a custom trophy list.' },
   },
 

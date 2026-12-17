@@ -8,6 +8,7 @@ export const business = {
   phoneHref: 'tel:+27718584498',
   email: 'ripleysafaris@gmail.com',
   whatsapp: 'https://wa.me/27718584498',
+  instagram: 'https://www.instagram.com/ripleysafaris/',
   address: {
     line: 'Farm a Boekenhoutfontein, R565',
     locality: 'Rustenburg',

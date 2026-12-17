@@ -130,6 +130,7 @@ function footer() {
         <li>${icon('phone')}<a href="${b.phoneHref}" data-track="phone">${b.phone}</a></li>
         <li>${icon('mail')}<a href="mailto:${b.email}" data-track="email">${b.email}</a></li>
         <li>${icon('message-circle')}<a href="${wa()}" rel="noopener" data-track="whatsapp">WhatsApp</a></li>
+        <li>${icon('camera')}<a href="${b.instagram}" rel="noopener" target="_blank">Instagram</a></li>
         <li>${icon('map-pin')}<a href="${b.mapsHref}" rel="noopener" target="_blank">${b.address.line}, ${b.address.locality}, ${b.address.region} ${b.address.postal}, ${b.address.country}</a></li></ul></div>
     </div>
     <div class="footer__bottom"><span>© ${new Date().getFullYear()} Ripley Safaris · Rustenburg, North West, South Africa · <a href="/privacy/">Privacy</a></span><a href="#top">Back to top ↑</a></div>
@@ -153,6 +154,7 @@ function businessNode() {
     address: { '@type': 'PostalAddress', streetAddress: b.address.line, addressLocality: b.address.locality, addressRegion: b.address.region, postalCode: b.address.postal, addressCountry: b.address.countryCode },
     areaServed: [{ '@type': 'Country', name: 'South Africa' }, { '@type': 'Country', name: 'Namibia' }],
     availableLanguage: 'English',
+    sameAs: [b.instagram],
   };
 }
 function graph({ path: p, name, description, type = 'WebPage', crumbs = [], extra = [] }) {
@@ -479,7 +481,7 @@ function packagesPage() {
   const row = p => { const [dur, note] = p.days.split(' · '); return `<tr><th scope="row"><a href="#${pkgAnchor(p)}">${p.name}</a></th><td>${dur}</td><td>${p.price}</td><td>${p.animals}</td><td>${note || '—'}</td></tr>`; };
   const before = `
 <section class="section"><div class="container">
-  ${sectionHead('Featured packages', 'Three ways to <em>hunt</em>', 'Every package includes a dedicated professional hunter, lodge accommodation, meals and airport transfers. Prices are in US dollars and listed prices exclude the items shown under “Exclusive” below.')}
+  ${sectionHead('Featured packages', 'Three South Africa <em>hunting packages</em>', 'Every package includes a dedicated professional hunter, lodge accommodation, meals and airport transfers. Prices are in US dollars and listed prices exclude the items shown under “Exclusive” below.')}
   <div class="pkg-grid">${pkgs}</div>
 </div></section>
 <section class="section section--alt" aria-labelledby="cmp-h"><div class="container">
@@ -508,7 +510,7 @@ function packagesPage() {
 </div></section>`;
   const offers = S.packages.map(p => serviceNode(p.name, `${p.days.split(' · ')[0]}: ${p.desc} Includes ${p.animals}. Items listed as exclusions on the page are not included.`, c.path + '#' + pkgAnchor(p), { '@type': 'Offer', price: p.price.replace(/[^0-9.]/g, ''), priceCurrency: 'USD', url: abs(c.path) || undefined }));
   const crumbs = [['Home', '/'], ['Packages', c.path]];
-  const fq = pickFaqs(c.faqIds);
+  const fq = [...pickFaqs(c.faqIds), ...c.extraFaqs];
   const body = `${pageHero({ kicker: c.kicker, h1: c.h1, lede: c.lede, hero: c.hero, crumbs })}${before}${after}${faqBlock(fq)}
 ${ctaBand({ title: c.cta.title, text: c.cta.text, imgId: 'image00245', pos: '40% 60%' })}`;
   return page({ path: c.path, title: c.title, description: c.description, active: 'packages', body, preload: preloadHero(c.hero.id), label: 'Packages', ogAlt: c.hero.alt, jsonld: graph({ path: c.path, name: c.title, description: c.description, type: 'CollectionPage', crumbs, extra: offers }) });
