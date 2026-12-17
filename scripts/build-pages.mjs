@@ -357,7 +357,7 @@ function home() {
 </section>
 
 <div class="band"><div class="container"><ul class="band__list" role="list" data-reveal="stagger">
-      <li><b>Plains game</b><span>Fair-chase, ethical selection</span></li>
+      <li><b>Plains game</b><span>Ethical selection</span></li>
       <li><b>Rustenburg</b><span>Privately run reserve, North West</span></li>
       <li><b>Namibia</b><span>Cross-border safaris on request</span></li>
     </ul></div></div>
@@ -848,7 +848,7 @@ if (SITE) {
 
 > Ripley Safaris — Professional Hunting Safaris in South Africa, with Cross-Border Hunting Arrangements into Namibia. Based at ${S.business.addressFull}. Telephone ${S.business.phone}; email ${S.business.email}.
 
-Facts: guided, fair-chase plains game hunting on a privately run reserve near Rustenburg (North West, South Africa); dedicated professional hunter with every booking; thatch-and-stone lodge; fixed-price packages of 6, 8 and 10 days (US$5,000, US$7,000 and US$11,000) plus custom safaris at daily rates; Namibia hunts are arranged on request (cross-border), not on the Rustenburg property. Trophy fees are quoted per species on request.
+Facts: guided plains game hunting on a privately run reserve near Rustenburg (North West, South Africa); dedicated professional hunter with every booking; thatch-and-stone lodge; fixed-price packages of 6, 8 and 10 days (US$5,000, US$7,000 and US$11,000) plus custom safaris at daily rates; Namibia hunts are arranged on request (cross-border), not on the Rustenburg property. Trophy fees are quoted per species on request.
 
 ## Key pages
 ${core.map(link).join('\n')}

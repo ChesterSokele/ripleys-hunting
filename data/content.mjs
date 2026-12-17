@@ -17,7 +17,7 @@ export { EXT };
 export const faqs = [
   ['Where can I go hunting in South Africa?',
    'Hunting takes place on private game farms and reserves in several South African provinces. Ripley Safaris hunts from Farm a Boekenhoutfontein on the R565 near Rustenburg, in the North West province.',
-   '<p>Plains game hunting is concentrated on private land, where the landowner or outfitter controls access, and each province applies its own hunting regulations. Ripley Safaris is based on a privately run reserve near Rustenburg — roughly the bushveld north-west of Johannesburg — and offers guided, fair-chase hunts there. Read more on our <a href="/hunting-safaris-south-africa/">South Africa hunting safaris</a> page, or see the <a href="/hunting-lodge-rustenburg/">lodge and location</a>.</p>'],
+   '<p>Plains game hunting is concentrated on private land, where the landowner or outfitter controls access, and each province applies its own hunting regulations. Ripley Safaris is based on a privately run reserve near Rustenburg — roughly the bushveld north-west of Johannesburg — and offers guided hunts there. Read more on our <a href="/hunting-safaris-south-africa/">South Africa hunting safaris</a> page, or see the <a href="/hunting-lodge-rustenburg/">lodge and location</a>.</p>'],
   ['How much does a South African hunting safari cost?',
    'Ripley Safaris’ fixed-price packages are US$5,000 (6 days), US$7,000 (8 days) and US$11,000 (10 days); custom safaris are charged at daily rates from US$350 to US$450 per day.',
    '<p>The package price covers the listed animals, airport transfers, a dedicated professional hunter, accommodation and meals. It does not cover everything: internal flights, shipping and taxidermy, rifle hire and ammunition, VAT, the trophy handling fee and further items are extra. Our <a href="/hunting-safari-cost/">hunting safari cost guide</a> lists every inclusion and exclusion, and the <a href="/south-african-hunting-packages/">packages page</a> compares the three safaris. Final quotes are confirmed in writing.</p>'],
@@ -27,9 +27,9 @@ export const faqs = [
   ['What is plains game hunting?',
    'Plains game hunting means hunting the non-dangerous antelope and other grazing and browsing species of Africa’s savannas and bushveld, such as impala, kudu, wildebeest and zebra.',
    '<p>It is distinct from dangerous-game hunting (for example Cape buffalo), which uses heavier rifles and different safety practices. Plains game is the usual choice for first-time safari hunters. See our <a href="/plains-game-hunting-south-africa/">plains game hunting guide</a>.</p>'],
-  ['What is fair-chase hunting?',
-   'Fair chase is the ethical pursuit of a wild, free-ranging animal in a way that does not give the hunter an improper advantage over it.',
-   '<p>Ripley Safaris offers ethical, fair-chase hunting guided by a professional hunter. Wounded animals are treated as hunted and counted against the package, which keeps the emphasis on a clean, responsible shot. See <a href="/ethical-hunting-and-conservation/">ethical hunting and conservation</a>.</p>'],
+  ['What is ethical hunting?',
+   'Ethical hunting means respecting the animal: selecting a mature, suitable trophy and taking a clean, responsible shot.',
+   '<p>Ripley Safaris offers ethical hunting guided by a professional hunter. Wounded animals are treated as hunted and counted against the package, which keeps the emphasis on a clean, responsible shot. See <a href="/ethical-hunting-and-conservation/">ethical hunting and conservation</a>.</p>'],
   ['What does a hunting safari package include?',
    'Each package includes the listed animals plus airport pick-up and drop-off, hunting licence fees, a dedicated professional hunter, a hunting vehicle, lodge accommodation, all land transfers on safari, meals, drinks, wifi and laundry.',
    '<p>Staff such as chefs, trackers and skinners, and a tour of the Paul Kruger Museum on the reserve, are also included. Excluded items include flights, shipping and taxidermy, rifle hire and ammunition, VAT and the trophy handling fee. The complete lists are on the <a href="/hunting-safari-cost/">cost guide</a>.</p>'],
@@ -58,7 +58,7 @@ export const faqs = [
    'Trophies leaving South Africa need export documentation, and your home country may require its own import permits and health or wildlife paperwork.',
    `<p>Wildlife trade between countries can be controlled under ${EXT.cites}, and imports are regulated by your national authority — for example the ${EXT.fws} for hunters returning to the United States. Shipping and taxidermy are not included in the package price; plan the trophy-handling route before you travel.</p>`],
   ['Can beginners book a hunting safari?',
-   'Yes. The 6-day Beginners Safari (US$5,000) is designed as a gentle introduction to fair-chase hunting, and you can bring a friend or loved one.',
+   'Yes. The 6-day Beginners Safari (US$5,000) is designed as a gentle introduction to hunting, and you can bring a friend or loved one.',
    '<p>It lists one impala, one blesbok, one warthog and one wildebeest. Your professional hunter guides every step, including shot placement. See the <a href="/south-african-hunting-packages/#beginners-safari">Beginners Safari</a>.</p>'],
   ['Can I arrange a custom hunting itinerary?',
    'Yes. If the fixed packages do not suit you, a custom safari is charged by the day and built around the species you want most.',
@@ -83,9 +83,9 @@ export const pages = {
   southAfrica: {
     path: '/hunting-safaris-south-africa/', nav: 'South Africa',
     title: 'Hunting Safaris in South Africa | Ripley Safaris, Rustenburg',
-    description: 'Guided fair-chase hunting safaris in South Africa’s North West province: plains game, a dedicated professional hunter and lodge accommodation near Rustenburg.',
+    description: 'Guided hunting safaris in South Africa’s North West province: plains game, a dedicated professional hunter and lodge accommodation near Rustenburg.',
     kicker: 'South Africa · North West', h1: 'Hunting safaris in <em>South Africa</em>',
-    lede: 'Guided, fair-chase plains game hunting on a privately run reserve at Boekenhoutfontein, near Rustenburg.',
+    lede: 'Guided plains game hunting on a privately run reserve at Boekenhoutfontein, near Rustenburg.',
     hero: { id: 'image00245', alt: 'Blesbok on the plains of the reserve', pos: '40% 60%' }, schema: 'Service',
     sections: [
       { kicker: 'The experience', h2: 'What a Ripley Safaris hunt <em>looks like</em>', html: `
@@ -114,7 +114,7 @@ export const pages = {
       { kicker: 'Definition', h2: 'What is plains <em>game?</em>', html: `
         <p>“Plains game” is the hunting term for the non-dangerous antelope and other grazing and browsing animals of Africa’s savannas and bushveld — species such as impala, blesbok, kudu, wildebeest and zebra. It is contrasted with <em>dangerous game</em> such as Cape buffalo. Plains game is the most common choice for first-time safari hunters because it is hunted with ordinary hunting rifles and offers a wide variety of trophies.</p>` },
       { kicker: 'How it works', h2: 'A day with your <em>professional hunter</em>', html: `
-        <p>Your professional hunter drives or walks you through the reserve, glasses herds and chooses the animal worth taking. On Ripley Safaris hunts the emphasis is on <a href="/ethical-hunting-and-conservation/">fair chase</a> and a clean, ethical shot; our hunters walk you through shot placement before you ever raise the rifle. After the hunt, trackers and skinners look after the animal.</p>
+        <p>Your professional hunter drives or walks you through the reserve, glasses herds and chooses the animal worth taking. On Ripley Safaris hunts the emphasis is on <a href="/ethical-hunting-and-conservation/">ethical hunting</a> and a clean shot; our hunters walk you through shot placement before you ever raise the rifle. After the hunt, trackers and skinners look after the animal.</p>
         <ol class="tips" role="list"><li><span>Arrive, settle in and review species, shot placement and safety.</span></li><li><span>Zero or check your rifle if you are using your own or a hire rifle.</span></li><li><span>Hunt with your professional hunter — stalk, glass and select an animal.</span></li><li><span>Trophy care, evening meal in the boma and a plan for the next day.</span></li></ol>` },
       { kicker: 'Species', h2: 'Popular plains game <em>species</em>', html: `
         <p>Beginners often start with <a href="/species/impala-hunting-south-africa/">impala</a>, <a href="/species/blesbok-hunting-south-africa/">blesbok</a> and <a href="/species/warthog-hunting-south-africa/">warthog</a>. More experienced hunters look to <a href="/species/greater-kudu-hunting-south-africa/">greater kudu</a>, <a href="/species/nyala-hunting-south-africa/">nyala</a> and <a href="/species/sable-antelope-hunting-south-africa/">sable</a>. Browse them all in the <a href="/species/">species directory</a>, each with a difficulty rating from our professional hunters.</p>` },
@@ -228,13 +228,13 @@ export const pages = {
   ethics: {
     path: '/ethical-hunting-and-conservation/', nav: null,
     title: 'Ethical Hunting & Conservation | Ripley Safaris',
-    description: 'How Ripley Safaris approaches fair-chase hunting, professional guidance and responsible trophy practice on a privately run reserve in South Africa.',
+    description: 'How Ripley Safaris approaches ethical hunting, professional guidance and responsible trophy practice on a privately run reserve in South Africa.',
     kicker: 'Our approach', h1: 'Ethical hunting and <em>conservation</em>',
-    lede: 'Fair chase, professional guidance and accountability for every animal — how we hunt.',
+    lede: 'Ethics, professional guidance and accountability for every animal — how we hunt.',
     hero: { id: 'image00241', alt: 'Reviewing shot placement in the field', pos: '50% 50%' }, schema: 'Article',
     sections: [
-      { kicker: 'Principles', h2: 'Fair chase and <em>respect for the animal</em>', html: `
-        <p>Ripley Safaris offers a high-quality, ethical experience guided by a dedicated professional hunter matched to every booking. Fair chase means pursuing a wild animal without an improper advantage — selecting a mature, suitable trophy, taking time over shot placement and respecting the animal.</p>
+      { kicker: 'Principles', h2: 'Ethics and <em>respect for the animal</em>', html: `
+        <p>Ripley Safaris offers a high-quality, ethical experience guided by a dedicated professional hunter matched to every booking. Ethical hunting means selecting a mature, suitable trophy, taking time over shot placement and respecting the animal.</p>
         <p>Our professional hunters walk clients through shot placement before the hunt and review it in the field. Any animal wounded and found or lost is considered hunted and the full fee applies, which keeps the focus on a clean, responsible shot.</p>` },
       { kicker: 'Responsibility', h2: 'Regulation and <em>transparency</em>', html: `
         <p>Hunting in South Africa takes place on private land under provincial and national legislation, and trophy export is controlled through permits and, for listed species, ${EXT.cites}. Hunting licence fees are included in our package prices. Visitors should also check their own country’s import rules and any conservation status information for the species they wish to hunt, such as the ${EXT.iucn}.</p>` },
@@ -259,7 +259,7 @@ export const pages = {
       { kicker: 'Heritage', h2: 'The Paul Kruger <em>legacy</em>', html: `
         <p>Our reserve is a historic property once owned by former South African President Paul Kruger in the 1800s. His legacy lives on across the farm — from the Paul Kruger Museum, which houses his artefacts, to the sense of history that surrounds every hunt. Every guest receives a museum tour.</p>` },
       { kicker: 'What we offer', h2: 'Hunting, lodge and <em>custom safaris</em>', html: `
-        <ul class="checks" role="list"><li><a href="/hunting-safaris-south-africa/">Guided hunting safaris in South Africa</a> — plains game, fair chase.</li><li><a href="/south-african-hunting-packages/">Fixed-price packages</a> of 6, 8 and 10 days, and custom itineraries.</li><li><a href="/hunting-lodge-rustenburg/">Lodge accommodation</a> with suites, boma and lounge.</li><li><a href="/hunting-safaris-namibia/">Cross-border Namibia hunts</a> arranged on request.</li><li>Enquiries about fishing and videography, subject to confirmation of availability.</li></ul>` },
+        <ul class="checks" role="list"><li><a href="/hunting-safaris-south-africa/">Guided hunting safaris in South Africa</a> — plains game hunting.</li><li><a href="/south-african-hunting-packages/">Fixed-price packages</a> of 6, 8 and 10 days, and custom itineraries.</li><li><a href="/hunting-lodge-rustenburg/">Lodge accommodation</a> with suites, boma and lounge.</li><li><a href="/hunting-safaris-namibia/">Cross-border Namibia hunts</a> arranged on request.</li><li>Enquiries about fishing and videography, subject to confirmation of availability.</li></ul>` },
     ],
     faqIds: [6, 7, 8],
     cta: { title: 'Come and <em>meet us</em>', text: 'Talk to our team about the hunt you have in mind.' },

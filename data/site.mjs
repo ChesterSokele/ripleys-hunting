@@ -25,7 +25,7 @@ export const packages = [
   {
     badge: 'First Timer', name: 'Beginners Safari', days: '6 Day Safari · Bring a friend or loved one', price: '$5,000',
     animals: '1× Impala, 1× Blesbok, 1× Warthog, 1× Wildebeest',
-    desc: 'The perfect package for your first hunt — a gentle introduction to fair-chase safari hunting in South Africa.',
+    desc: 'The perfect package for your first hunt — a gentle introduction to safari hunting in South Africa.',
   },
   {
     badge: 'Most Popular', name: 'Deluxe Safari', days: '8 Day Safari', price: '$7,000', featured: true,
